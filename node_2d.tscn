@@ -1,10 +1,84 @@
-[gd_scene format=3 uid="uid://b0aj6illqowt3"]
+[gd_scene format=4 uid="uid://b0aj6illqowt3"]
 
 [ext_resource type="Script" uid="uid://b13co03g4dtk5" path="res://character_body_2d.gd" id="1_0e48y"]
 [ext_resource type="Texture2D" uid="uid://cgc267iej3lk8" path="res://assets/bg/bg-1-lastflame.png" id="1_epypp"]
 [ext_resource type="Texture2D" uid="uid://bf4jlavh4ufkq" path="res://assets/character/character-idle.png" id="2_0e48y"]
 [ext_resource type="Texture2D" uid="uid://1mbq533br46c" path="res://assets/character/character-walk.png" id="4_0hol4"]
 [ext_resource type="Texture2D" uid="uid://qqnomsoj6eig" path="res://assets/character/character-jump.png" id="4_q6r6c"]
+[ext_resource type="Texture2D" uid="uid://cyq0iti52kbim" path="res://assets/objects/stones/stone-tiles-0.png" id="6_hqns4"]
+[ext_resource type="Texture2D" uid="uid://b7t2ny8l2ixa6" path="res://assets/objects/stones/stone-tiles-1.png" id="7_x0ka3"]
+[ext_resource type="Texture2D" uid="uid://304kkpi63ngb" path="res://assets/objects/stones/stone-tiles-2.png" id="8_0h7mo"]
+[ext_resource type="Texture2D" uid="uid://duie15lna2jug" path="res://assets/objects/stones/stone-tiles-top-0-sheet.png" id="9_ir8iy"]
+[ext_resource type="Texture2D" uid="uid://bvjjn5bwwe50m" path="res://assets/objects/stones/stone-tiles-topside-L-sheet.png" id="10_hqns4"]
+[ext_resource type="Texture2D" uid="uid://wooabxim0d" path="res://assets/objects/stones/stone-tiles-topside-R-sheet.png" id="11_hqns4"]
+[ext_resource type="Script" uid="uid://cxsv55olus7if" path="res://canvas_layer.gd" id="12_x0ka3"]
+
+[sub_resource type="Environment" id="Environment_wsohs"]
+glow_enabled = true
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_hqns4"]
+polygon = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_flf07"]
+texture = ExtResource("6_hqns4")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_hqns4")
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:0/0/physics_layer_1/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:0/0/physics_layer_3/polygon_0/points = PackedVector2Array(-16, -1.0319061, 2.9974406, -1.0319042, 3.0957165, 16, -16, 16)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_x0ka3"]
+polygon = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_k73cj"]
+texture = ExtResource("7_x0ka3")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_x0ka3")
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:0/0/physics_layer_1/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rjqkl"]
+texture = ExtResource("8_0h7mo")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:0/0/physics_layer_1/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fs4d3"]
+texture = ExtResource("9_ir8iy")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_1/polygon_0/points = PackedVector2Array(-16, -1.0795212, 16, -1.0795212, 16, 16, -16, 16)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7vxoj"]
+texture = ExtResource("10_hqns4")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-3.0788426, -1.0817556, 16, -1.0795212, 16, 16, -2.9678936, 16)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ei405"]
+texture = ExtResource("11_hqns4")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_2/polygon_0/points = PackedVector2Array(-3.0788426, -1.0817556, 16, -1.0795212, 16, 16, -2.9678936, 16)
+0:0/0/physics_layer_3/polygon_0/points = PackedVector2Array(-16, -1.0319061, 2.9974406, -1.0319042, 3.0957165, 16, -16, 16)
+
+[sub_resource type="TileSet" id="TileSet_kt675"]
+tile_size = Vector2i(32, 32)
+occlusion_layer_0/light_mask = 1
+occlusion_layer_0/sdf_collision = true
+physics_layer_0/collision_layer = 1
+physics_layer_1/collision_layer = 1
+physics_layer_2/collision_layer = 1
+physics_layer_3/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_flf07")
+sources/1 = SubResource("TileSetAtlasSource_k73cj")
+sources/2 = SubResource("TileSetAtlasSource_rjqkl")
+sources/3 = SubResource("TileSetAtlasSource_fs4d3")
+sources/4 = SubResource("TileSetAtlasSource_7vxoj")
+sources/5 = SubResource("TileSetAtlasSource_ei405")
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_rjqkl"]
 atlas = ExtResource("4_q6r6c")
@@ -165,8 +239,23 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wsohs"]
 size = Vector2(20, 63)
 
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_epypp"]
-distance = 41.0
+[sub_resource type="Gradient" id="Gradient_hqns4"]
+offsets = PackedFloat32Array(0, 0.10902256, 1)
+colors = PackedColorArray(3.6144817, 3.6144817, 3.6144817, 1, 3.3294222, 3.3294222, 3.3294222, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_bbh66"]
+gradient = SubResource("Gradient_hqns4")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x0ka3"]
+bg_color = Color(1, 0.3243937, 0.40423843, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0h7mo"]
+bg_color = Color(0.5614775, 0.5528773, 0.99999744, 1)
 
 [node name="Node2D" type="Node2D" unique_id=1911158679]
 
@@ -174,7 +263,18 @@ distance = 41.0
 scale = Vector2(1.805, 1.805)
 texture = ExtResource("1_epypp")
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=207215274]
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1662458443]
+color = Color(0.18222904, 0.218027, 0.33388424, 1)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1730550623]
+environment = SubResource("Environment_wsohs")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1511978088]
+tile_map_data = PackedByteArray("AADw/wQAAAAAAAAAAADx/wQAAAAAAAAAAADy/wQAAAAAAAAAAADz/wQAAAAAAAAAAAD0/wQAAAAAAAAAAAD1/wQAAAAAAAAAAAD2/wQAAAAAAAAAAAD2/wUAAAAAAAAAAAD3/wUAAAAAAAAAAAD4/wUAAAAAAAAAAAD5/wUAAAAAAAAAAAD6/wUAAAAAAAAAAAD6/wYAAAAAAAAAAAD7/wYAAAAAAAAAAAD8/wYAAAAAAAAAAAD8/wcAAQAAAAAAAAD9/wcAAQAAAAAAAADu/wMAAAAAAAAAAADv/wMAAAAAAAAAAAD0/wUAAQAAAAAAAAD1/wUAAQAAAAAAAAD1/wYAAQAAAAAAAAD2/wYAAQAAAAAAAAD3/wYAAQAAAAAAAAD4/wYAAQAAAAAAAAD5/wYAAQAAAAAAAAD5/wcAAgAAAAAAAAD6/wcAAQAAAAAAAAD7/wcAAQAAAAAAAAD8/wgAAgAAAAAAAAD8/wkAAgAAAAAAAADu/wQAAQAAAAAAAADv/wQAAQAAAAAAAAD2/wcAAgAAAAAAAAD1/wcAAgAAAAAAAAD0/wcAAgAAAAAAAAD0/wYAAQAAAAAAAADz/wYAAQAAAAAAAADz/wUAAQAAAAAAAADy/wUAAQAAAAAAAADx/wUAAQAAAAAAAADw/wUAAQAAAAAAAADv/wUAAQAAAAAAAADu/wUAAQAAAAAAAADu/wYAAQAAAAAAAADu/wcAAgAAAAAAAADu/wgAAgAAAAAAAADu/wkAAgAAAAAAAADv/wkAAgAAAAAAAADv/wgAAgAAAAAAAADv/wcAAgAAAAAAAADv/wYAAQAAAAAAAADw/wYAAQAAAAAAAADw/wcAAgAAAAAAAADw/wgAAgAAAAAAAADw/wkAAgAAAAAAAADx/wkAAgAAAAAAAADx/wgAAgAAAAAAAADx/wcAAgAAAAAAAADx/wYAAQAAAAAAAADy/wYAAQAAAAAAAADy/wcAAgAAAAAAAADy/wgAAgAAAAAAAADy/wkAAgAAAAAAAADz/wkAAgAAAAAAAADz/wgAAgAAAAAAAADz/wcAAgAAAAAAAAD0/wgAAgAAAAAAAAD0/wkAAgAAAAAAAAD1/wkAAgAAAAAAAAD1/wgAAgAAAAAAAAD2/wgAAgAAAAAAAAD2/wkAAgAAAAAAAAD3/wkAAgAAAAAAAAD3/wgAAgAAAAAAAAD3/wcAAgAAAAAAAAD4/wcAAgAAAAAAAAD4/wgAAgAAAAAAAAD4/wkAAgAAAAAAAAD5/wkAAgAAAAAAAAD5/wgAAgAAAAAAAAD6/wgAAgAAAAAAAAD6/wkAAgAAAAAAAAD7/wkAAgAAAAAAAAD7/wgAAgAAAAAAAADt/wcAAgAAAAAAAADu/wIAAAAAAAAAAAACAAcAAQAAAAAAAAADAAcAAQAAAAAAAAAEAAcAAQAAAAAAAAAFAAcAAQAAAAAAAAAGAAcAAQAAAAAAAAAHAAcAAgAAAAAAAAAEAAYAAAAAAAAAAAAFAAYAAQAAAAAAAAAGAAYAAQAAAAAAAAAFAAUAAAAAAAAAAAAGAAQAAwAAAAAAAAAHAAQAAwAAAAAAAAAIAAQAAAAAAAAAAAAKAAIAAwAAAAAAAAALAAIAAwAAAAAAAAAMAAIAAwAAAAAAAAABAAcAAQAAAAAAAAABAAgAAgAAAAAAAAABAAkAAgAAAAAAAAANAAIAAwAAAAAAAAAGAAUAAQAAAAAAAAAHAAUAAQAAAAAAAAAIAAUAAQAAAAAAAAAJAAUAAQAAAAAAAAAKAAUAAQAAAAAAAAAKAAQAAQAAAAAAAAAJAAQAAwAAAAAAAAAKAAMAAQAAAAAAAAALAAMAAQAAAAAAAAAMAAMAAQAAAAAAAAANAAMAAQAAAAAAAAANAAQAAgAAAAAAAAANAAUAAgAAAAAAAAANAAYAAgAAAAAAAAANAAcAAgAAAAAAAAANAAgAAgAAAAAAAAANAAkAAgAAAAAAAAAMAAkAAgAAAAAAAAALAAkAAgAAAAAAAAAKAAkAAgAAAAAAAAAJAAkAAgAAAAAAAAAIAAkAAgAAAAAAAAAHAAkAAgAAAAAAAAAHAAgAAgAAAAAAAAAIAAcAAgAAAAAAAAAHAAYAAQAAAAAAAAACAAgAAgAAAAAAAAACAAkAAgAAAAAAAAADAAgAAgAAAAAAAAAEAAgAAgAAAAAAAAAFAAgAAgAAAAAAAAADAAkAAgAAAAAAAAAGAAgAAgAAAAAAAAAEAAkAAgAAAAAAAAAFAAkAAgAAAAAAAAAGAAkAAgAAAAAAAAALAAgAAgAAAAAAAAAMAAgAAgAAAAAAAAAKAAgAAgAAAAAAAAALAAcAAgAAAAAAAAAMAAcAAgAAAAAAAAAOAAcAAgAAAAAAAAAPAAcAAgAAAAAAAAAKAAcAAgAAAAAAAAAJAAcAAgAAAAAAAAAJAAgAAgAAAAAAAAAIAAgAAgAAAAAAAAAMAAYAAgAAAAAAAAALAAYAAgAAAAAAAAAKAAYAAgAAAAAAAAAOAAUAAgAAAAAAAAAMAAUAAgAAAAAAAAAJAAYAAgAAAAAAAAAIAAYAAgAAAAAAAAALAAUAAgAAAAAAAAAMAAQAAgAAAAAAAAALAAQAAQAAAAAAAAAOAAMAAQAAAAAAAAAPAAMAAgAAAAAAAAAQAAMAAgAAAAAAAAARAAMAAgAAAAAAAAASAAMAAQAAAAAAAAARAAQAAgAAAAAAAAAQAAQAAgAAAAAAAAAPAAQAAgAAAAAAAAAOAAQAAgAAAAAAAAAPAAUAAgAAAAAAAAASAAQAAgAAAAAAAAATAAQAAQAAAAAAAAAUAAQAAQAAAAAAAAAOAAYAAgAAAAAAAAAPAAYAAgAAAAAAAAAQAAUAAgAAAAAAAAARAAUAAgAAAAAAAAAQAAYAAgAAAAAAAAASAAUAAQAAAAAAAAARAAYAAgAAAAAAAAAQAAcAAgAAAAAAAAAOAAgAAgAAAAAAAAAPAAgAAgAAAAAAAAAQAAgAAgAAAAAAAAARAAcAAgAAAAAAAAASAAcAAgAAAAAAAAARAAgAAgAAAAAAAAASAAgAAgAAAAAAAAAOAAkAAgAAAAAAAAAPAAkAAgAAAAAAAAAQAAkAAgAAAAAAAAARAAkAAgAAAAAAAAASAAkAAgAAAAAAAAATAAkAAgAAAAAAAAAOAAIAAwAAAAAAAAAPAAIAAwAAAAAAAAAQAAIAAwAAAAAAAAARAAIAAwAAAAAAAAASAAIAAwAAAAAAAAD9/wgAAgAAAAAAAAD9/wkAAgAAAAAAAAD+/wgAAgAAAAAAAAD//wgAAgAAAAAAAAAAAAgAAgAAAAAAAAD+/wcAAQAAAAAAAAD//wcAAQAAAAAAAAAAAAcAAQAAAAAAAAD9/wYAAAAAAAAAAAD+/wYAAAAAAAAAAAD//wYAAAAAAAAAAAAAAAYAAAAAAAAAAAABAAYAAAAAAAAAAAACAAYAAAAAAAAAAAADAAYAAAAAAAAAAAD+/wkAAgAAAAAAAAD//wkAAgAAAAAAAAAAAAkAAgAAAAAAAAATAAcAAgAAAAAAAAASAAYAAgAAAAAAAAATAAYAAgAAAAAAAAAUAAYAAgAAAAAAAAAFAAQAAwAAAAAAAAAEAAQAAwAAAAAAAAAJAAIABAAAAAAAAAATAAIABQAAAAAAAAAAAAUAAAAAAAAAAAAAAAQAAAAAAAAAAAAIAAMAAAAAAAAAAAAAAAMAAAAAAAAAAAD1/wMAAgAAAAAAAAD1/wIAAgAAAAAAAAD1/wEAAgAAAAAAAAD4/wQAAgAAAAAAAAD4/wMAAgAAAAAAAAD4/wIAAgAAAAAAAAA=")
+tile_set = SubResource("TileSet_kt675")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=207215274 groups=["player"]]
+position = Vector2(169, -56)
 script = ExtResource("1_0e48y")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=1019304723]
@@ -188,14 +288,40 @@ position = Vector2(-337, 95.5)
 scale = Vector2(2.085, 2.085)
 shape = SubResource("RectangleShape2D_wsohs")
 
-[node name="Camera2D" type="Camera2D" parent="CharacterBody2D/CollisionShape2D" unique_id=284223996]
-position = Vector2(-0.47961628, -24.220621)
-scale = Vector2(0.47961628, 0.47961628)
-zoom = Vector2(1.42, 1.42)
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=284223996]
+position = Vector2(-338, 95)
+zoom = Vector2(1.425, 1.425)
 
-[node name="Area2D" type="StaticBody2D" parent="." unique_id=1324808256]
-position = Vector2(14, 5)
+[node name="PointLight2D" type="PointLight2D" parent="CharacterBody2D" unique_id=318034846]
+position = Vector2(-338.03, 56.62)
+scale = Vector2(0.657, 0.657)
+color = Color(0.9836007, 0.56842583, 0.23408288, 1)
+energy = 1.3
+shadow_enabled = true
+shadow_filter = 1
+texture = SubResource("GradientTexture2D_bbh66")
+texture_scale = 1.5
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1182131356]
-position = Vector2(-256, 255)
-shape = SubResource("WorldBoundaryShape2D_epypp")
+[node name="CanvasLayer" type="CanvasLayer" parent="CharacterBody2D" unique_id=605989198]
+script = ExtResource("12_x0ka3")
+
+[node name="Control" type="Control" parent="CharacterBody2D/CanvasLayer" unique_id=818899966]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ProgressBar" type="ProgressBar" parent="CharacterBody2D/CanvasLayer/Control" unique_id=421298834]
+custom_minimum_size = Vector2(150, 16)
+layout_mode = 0
+offset_left = -490.0
+offset_top = -87.0
+offset_right = -289.0
+offset_bottom = -60.0
+offset_transform_enabled = true
+offset_transform_position = Vector2(20, 20)
+offset_transform_position_ratio = Vector2(150, 16)
+offset_transform_scale = Vector2(1.22, 1.22)
+theme_override_styles/background = SubResource("StyleBoxFlat_x0ka3")
+theme_override_styles/fill = SubResource("StyleBoxFlat_0h7mo")
+value = 100.0
