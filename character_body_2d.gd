@@ -30,8 +30,6 @@ func _physics_process(delta):
 	else:
 		sprite.play("idle")
 	
-	move_and_slide()
-	
 	#movement and aanimation code
 	var drain = DRAIN_MOVE if dir != 0 else DRAIN_IDLE
 	set_flame(flame-drain * delta)
@@ -67,6 +65,6 @@ func set_flame(v):
 	light.texture_scale = lerp(0.6,2.0,f)
 	light.energy = lerp(0.5,1.3,f)
 	if flame <=0.0:
-		die()
+		call_deferred("die")
 func refill(amount = MAX_FLAME):
 	set_flame(flame + amount)
