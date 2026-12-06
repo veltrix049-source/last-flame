@@ -55,7 +55,17 @@ var flame = MAX_FLAME
 func _ready():
 	add_to_group("player")
 
+@onready var fade = $"../fadelayer/dead_fade_color"
+var dead = false
+
 func die():
+	if dead:
+		return
+	dead = true
+	set_physics_process(false)
+	var tween = create_tween()
+	tween.tween_property(fade,"color:a", 1.0,0.5)
+	await tween.finished
 	get_tree().reload_current_scene()
 
 func set_flame(v):
@@ -68,3 +78,6 @@ func set_flame(v):
 		call_deferred("die")
 func refill(amount = MAX_FLAME):
 	set_flame(flame + amount)
+	
+func drain(amount):
+	set_flame(flame - amount)
