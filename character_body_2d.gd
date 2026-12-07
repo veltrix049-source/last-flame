@@ -1,12 +1,24 @@
 extends CharacterBody2D
 
 const SPEED = 200.0
-const JUMP_VELOCITY = -400.0
+const JUMP_VELOCITY = -450.0
 const GRAVITY = 1000.0
-
+const BURN_DRAIN = 8.0
+const PUSH_FORCE = 40.0
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
+@onready var burn_zone = $burnzone
+
+
 
 func _physics_process(delta):
+	
+	if Input.is_action_pressed("burn") and flame> 0.0:
+		set_flame(flame - BURN_DRAIN*delta)
+		for body in burn_zone.get_overlapping_bodies():
+			if body.is_in_group("ice"):
+				body.melt(delta)
+	burn_zone.position.x = -abs(burn_zone.position.x) if sprite.flip_h else abs(burn_zone.position.x)
+
 	if not is_on_floor():
 		velocity.y += GRAVITY * delta
 
@@ -15,6 +27,12 @@ func _physics_process(delta):
 
 	var dir = Input.get_axis("ui_left","ui_right")
 	velocity.x = dir * SPEED
+	#box oushing code
+	for i in get_slide_collision_count():
+		var c = get_slide_collision(i)
+		var other = c.get_collider()
+		if other is RigidBody2D:
+			other.apply_central_impulse(-c.get_normal()*PUSH_FORCE)
 	
 	if dir !=0:
 		sprite.flip_h = dir < 0
