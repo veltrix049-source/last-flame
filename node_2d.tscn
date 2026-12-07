@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://cyq0iti52kbim" path="res://assets/objects/stones/stone-tiles-0.png" id="6_hqns4"]
 [ext_resource type="Texture2D" uid="uid://b7t2ny8l2ixa6" path="res://assets/objects/stones/stone-tiles-1.png" id="7_x0ka3"]
 [ext_resource type="Texture2D" uid="uid://304kkpi63ngb" path="res://assets/objects/stones/stone-tiles-2.png" id="8_0h7mo"]
+[ext_resource type="Script" uid="uid://ox0dqk1b2mt7" path="res://npc.gd" id="9_7vxoj"]
 [ext_resource type="Texture2D" uid="uid://duie15lna2jug" path="res://assets/objects/stones/stone-tiles-top-0-sheet.png" id="9_ir8iy"]
 [ext_resource type="Texture2D" uid="uid://bvjjn5bwwe50m" path="res://assets/objects/stones/stone-tiles-topside-L-sheet.png" id="10_hqns4"]
 [ext_resource type="Texture2D" uid="uid://wooabxim0d" path="res://assets/objects/stones/stone-tiles-topside-R-sheet.png" id="11_hqns4"]
@@ -97,6 +98,12 @@ sources/2 = SubResource("TileSetAtlasSource_rjqkl")
 sources/3 = SubResource("TileSetAtlasSource_fs4d3")
 sources/4 = SubResource("TileSetAtlasSource_7vxoj")
 sources/5 = SubResource("TileSetAtlasSource_ei405")
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bbh66"]
+radius = 72.33948
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7vxoj"]
+bg_color = Color(0.52260476, 0.0001321189, 0.4965989, 1)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kt675"]
 size = Vector2(64, 136)
@@ -351,11 +358,46 @@ offset_right = 1167.0
 offset_bottom = 687.0
 color = Color(0, 0, 0, 0)
 
+[node name="NPC" type="Area2D" parent="." unique_id=1906743402]
+script = ExtResource("9_7vxoj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NPC" unique_id=2047396497]
+position = Vector2(1556, -129)
+shape = SubResource("CircleShape2D_bbh66")
+
+[node name="prompt" type="Label" parent="NPC" unique_id=169605406]
+offset_left = 1562.0
+offset_top = -170.0
+offset_right = 1602.0
+offset_bottom = -147.0
+text = "E"
+
+[node name="DialogueLayer" type="CanvasLayer" parent="NPC" unique_id=2065112368]
+layer = 3
+
+[node name="Panel" type="Panel" parent="NPC/DialogueLayer" unique_id=2044489503]
+offset_left = 80.0
+offset_top = 270.0
+offset_right = 560.0
+offset_bottom = 340.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_7vxoj")
+
+[node name="Label" type="Label" parent="NPC/DialogueLayer/Panel" unique_id=1536603690]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "test"
+
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=207215274 groups=["player"]]
 position = Vector2(169, -56)
 script = ExtResource("1_0e48y")
 
 [node name="burnzone" type="Area2D" parent="CharacterBody2D" unique_id=1636441095]
+position = Vector2(14, 5)
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="CharacterBody2D/burnzone" unique_id=773084853]
 position = Vector2(1650, -136)
