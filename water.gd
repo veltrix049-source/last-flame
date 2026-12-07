@@ -1,6 +1,6 @@
 extends Area2D
 
-@export var drain_rate = 40.0 #flame per second
+@export var drain_rate = 50.0 #flame per second
 var player = null
 
 func _ready():
