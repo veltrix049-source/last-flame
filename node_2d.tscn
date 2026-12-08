@@ -142,10 +142,10 @@ animations = [{
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_bbh66"]
-radius = 84.38009
+radius = 105.11898
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7vxoj"]
-bg_color = Color(0.52260476, 0.0001321189, 0.4965989, 1)
+bg_color = Color(0.017560704, 0.08110655, 0.16586775, 1)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kt675"]
 size = Vector2(64, 136)
@@ -418,7 +418,8 @@ position = Vector2(-413, 60)
 scale = Vector2(2.225, 2.225)
 sprite_frames = SubResource("SpriteFrames_kt675")
 animation = &"NPC-purple"
-frame_progress = 0.11009812
+frame = 2
+frame_progress = 0.8559912
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="NPC" unique_id=2047396497]
 position = Vector2(-418, 62)
@@ -437,7 +438,7 @@ layer = 3
 [node name="Panel" type="Panel" parent="NPC/DialogueLayer" unique_id=2044489503]
 offset_left = 80.0
 offset_top = 270.0
-offset_right = 560.0
+offset_right = 500.0
 offset_bottom = 340.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_7vxoj")
 
@@ -449,7 +450,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
-text = "test"
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=207215274 groups=["player"]]
 position = Vector2(169, -56)
@@ -471,7 +471,7 @@ animation = &"fall"
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=284223996]
 position = Vector2(-409, 69)
 zoom = Vector2(1.68, 1.68)
-limit_top = -10000385
+limit_left = -570
 
 [node name="PointLight2D" type="PointLight2D" parent="CharacterBody2D" unique_id=318034846]
 position = Vector2(-409, 29)

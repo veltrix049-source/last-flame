@@ -1,5 +1,6 @@
 extends Area2D
-@export var lines: Array[String]=["testing flame npc"]
+@export var lines: Array[String]=["Flame...,Your life is your light, don't let that burn out.
+ Follow the light"]
 
 var player = null
 var index = -1
@@ -13,6 +14,7 @@ func _ready():
 	box.hide()
 	body_entered.connect(_on_body_entered)
 	body_exited.connect(_on_body_exited)
+	$AnimatedSprite2D.play("NPC-purple")
 	
 func _on_body_entered(body):
 	if body.is_in_group("player"):
@@ -48,3 +50,6 @@ func end_dialogue():
 	box.hide()
 	if player != null:
 		prompt.show()
+		
+
+	
