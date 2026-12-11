@@ -1,7 +1,7 @@
 extends AnimatableBody2D
 
-@export var distance := Vector2(0,-270)
-@export var duration :=2.0
+@export var distance := Vector2(0,-600)
+@export var duration :=3.0
 
 func _ready():
 	var start := position
