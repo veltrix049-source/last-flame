@@ -76,7 +76,11 @@ func _ready():
 	add_to_group("player")
 	if GameState.checkpoint != null:
 		print("player ready check point is=",GameState.checkpoint)
-		global_position=GameState.checkpoint
+		global_position=GameState.checkpoint 
+		print("set to", global_position)
+		await get_tree().create_timer(1.0).timeout
+		print("1 sec later",global_position)
+		
 #respawn code ends here
 	add_to_group("player")
 @onready var fade = $"../fadelayer/dead_fade_color"

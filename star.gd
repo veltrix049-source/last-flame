@@ -24,7 +24,7 @@ func _unhandled_input(event):
 		save()
 
 func save():
-	GameState.checkpoint=star.global_position+Vector2(0,-40)
+	GameState.checkpoint=star.global_position+Vector2(0,-80)
 	print("saved at",GameState.checkpoint)
 	player.refill()
 	var tween= create_tween()
