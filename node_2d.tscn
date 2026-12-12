@@ -28,6 +28,7 @@
 [ext_resource type="Script" uid="uid://c1gf4nbadn36x" path="res://movingplatform4.gd" id="26_2hxjc"]
 [ext_resource type="Script" uid="uid://dgo6maq4ryscb" path="res://movingPlatForm-2.gd" id="26_gt76g"]
 [ext_resource type="Script" uid="uid://sxsyt4wcodkt" path="res://movingPlatForm3.gd" id="27_1fr6y"]
+[ext_resource type="Script" uid="uid://txb43ihxdbjn" path="res://star.gd" id="29_ebxd8"]
 
 [sub_resource type="Environment" id="Environment_wsohs"]
 glow_enabled = true
@@ -426,6 +427,9 @@ size = Vector2(125, 15)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1fr6y"]
 size = Vector2(87, 15)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wsohs"]
+radius = 79.9062
 
 [node name="Node2D" type="Node2D" unique_id=1911158679 groups=["ice"]]
 
@@ -949,3 +953,22 @@ texture = ExtResource("9_ir8iy")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D3" unique_id=224875358]
 position = Vector2(4861, 63)
 shape = SubResource("RectangleShape2D_wsohs")
+
+[node name="star" type="Area2D" parent="." unique_id=45616460]
+position = Vector2(2154, 462)
+script = ExtResource("29_ebxd8")
+
+[node name="Sprite2D" type="Sprite2D" parent="star" unique_id=1794837539]
+position = Vector2(-2, 0)
+texture = ExtResource("18_k73cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="star" unique_id=501519814]
+position = Vector2(1, -1)
+shape = SubResource("CircleShape2D_wsohs")
+
+[node name="Prompt" type="Label" parent="star" unique_id=1304151231]
+offset_left = 51.0
+offset_top = -40.0
+offset_right = 91.0
+offset_bottom = -17.0
+text = "E"
