@@ -1,0 +1,10 @@
+extends AnimatableBody2D
+
+@export var distance := Vector2(0,475)
+@export var duration :=3.5
+
+func _ready():
+	var start := position
+	var tween :=create_tween().set_loops()
+	tween.tween_property(self,"position",start+distance,duration)
+	tween.tween_property(self,"position",start,duration)
