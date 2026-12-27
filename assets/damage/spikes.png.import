@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://4egfeb41qlvl"
-path="res://.godot/imported/bg-gamble.png-6a8a36d07185694ae02f0f31c58ab5f7.ctex"
+uid="uid://dnc8q8coypfjy"
+path="res://.godot/imported/spikes.png-f2bea808881ffabc91aec34b680b43d3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/last flame/jamgam/bg-gamble.png"
-dest_files=["res://.godot/imported/bg-gamble.png-6a8a36d07185694ae02f0f31c58ab5f7.ctex"]
+source_file="res://assets/damage/spikes.png"
+dest_files=["res://.godot/imported/spikes.png-f2bea808881ffabc91aec34b680b43d3.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dnnsjop8mp1t1"
-path="res://.godot/imported/Sprite-0007.png-4a7909fbb1c768f65c38eeae80848266.ctex"
+uid="uid://dwxw8sfnpw2rr"
+path="res://.godot/imported/stone_wall.png-0b71896f433904d7648f6c3dae7bc4bb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/last flame/jamgam/Sprite-0007.png"
-dest_files=["res://.godot/imported/Sprite-0007.png-4a7909fbb1c768f65c38eeae80848266.ctex"]
+source_file="res://assets/objects/stones/stone_wall.png"
+dest_files=["res://.godot/imported/stone_wall.png-0b71896f433904d7648f6c3dae7bc4bb.ctex"]
 
 [params]
 

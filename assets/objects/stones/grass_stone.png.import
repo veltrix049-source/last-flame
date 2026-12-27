@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bddklmjdme3we"
-path="res://.godot/imported/box-2.png-01c601870a5b8e637674814b46ad416e.ctex"
+uid="uid://b5rs2eol6d7sf"
+path="res://.godot/imported/grass_stone.png-d6b08092a818da111b69e1c13a51eaa4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/last flame/box-2.png"
-dest_files=["res://.godot/imported/box-2.png-01c601870a5b8e637674814b46ad416e.ctex"]
+source_file="res://assets/objects/stones/grass_stone.png"
+dest_files=["res://.godot/imported/grass_stone.png-d6b08092a818da111b69e1c13a51eaa4.ctex"]
 
 [params]
 

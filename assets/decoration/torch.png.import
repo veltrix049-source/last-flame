@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cnoona0qyhb4a"
-path="res://.godot/imported/box-0.png-d977d553bafacbc54d3f903286e271f9.ctex"
+uid="uid://b6bya1qkcbw0d"
+path="res://.godot/imported/torch.png-15abba578244a4bd4bd709bd022a451b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/last flame/box-0.png"
-dest_files=["res://.godot/imported/box-0.png-d977d553bafacbc54d3f903286e271f9.ctex"]
+source_file="res://assets/decoration/torch.png"
+dest_files=["res://.godot/imported/torch.png-15abba578244a4bd4bd709bd022a451b.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c0vrpeaxftmfc"
-path="res://.godot/imported/Sprite-0009.png-51b7b552e526a095d28e8a3f6aa456af.ctex"
+uid="uid://ci0vf11vlln8f"
+path="res://.godot/imported/oldstone.png-dd37bda922abf541ad3b94d1ae4b3c49.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/last flame/jamgam/Sprite-0009.png"
-dest_files=["res://.godot/imported/Sprite-0009.png-51b7b552e526a095d28e8a3f6aa456af.ctex"]
+source_file="res://assets/objects/stones/oldstone.png"
+dest_files=["res://.godot/imported/oldstone.png-dd37bda922abf541ad3b94d1ae4b3c49.ctex"]
 
 [params]
 

@@ -81,7 +81,7 @@ func _ready():
 		await get_tree().create_timer(1.0).timeout
 		print("1 sec later",global_position)
 		
-#respawn code ends here
+#respawn code ends 
 	add_to_group("player")
 @onready var fade = $"../fadelayer/dead_fade_color"
 var dead = false

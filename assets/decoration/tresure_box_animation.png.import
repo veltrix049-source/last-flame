@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bus6uoa8yfv78"
-path="res://.godot/imported/Sprite-0003.png-29399a4c0c7fc1e3c3ac27ecb29549a8.ctex"
+uid="uid://cegcjxbteabn4"
+path="res://.godot/imported/tresure_box_animation.png-0020b04334cf5e0af3ae5b59053ad333.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/last flame/jamgam/Sprite-0003.png"
-dest_files=["res://.godot/imported/Sprite-0003.png-29399a4c0c7fc1e3c3ac27ecb29549a8.ctex"]
+source_file="res://assets/decoration/tresure_box_animation.png"
+dest_files=["res://.godot/imported/tresure_box_animation.png-0020b04334cf5e0af3ae5b59053ad333.ctex"]
 
 [params]
 

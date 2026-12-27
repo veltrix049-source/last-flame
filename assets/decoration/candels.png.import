@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://xipji5ng0ijb"
-path="res://.godot/imported/Sprite-0005.png-fd22aa364eafeb255fba27c80a2869e4.ctex"
+uid="uid://b0o6qaehjpqhc"
+path="res://.godot/imported/candels.png-25102f05a21415bf6c4867920ba73231.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/last flame/jamgam/Sprite-0005.png"
-dest_files=["res://.godot/imported/Sprite-0005.png-fd22aa364eafeb255fba27c80a2869e4.ctex"]
+source_file="res://assets/decoration/candels.png"
+dest_files=["res://.godot/imported/candels.png-25102f05a21415bf6c4867920ba73231.ctex"]
 
 [params]
 
