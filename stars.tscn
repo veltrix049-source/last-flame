@@ -219,13 +219,13 @@ animations = [{
 "speed": 4.0
 }]
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fec62"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pga1i"]
 texture = ExtResource("6_pga1i")
 texture_region_size = Vector2i(64, 64)
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -1.233738, 32, -0.9253006, 32, -32, 32, 32, -32, 32)
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tva76"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pukdt"]
 texture = ExtResource("7_pukdt")
 texture_region_size = Vector2i(64, 64)
 0:0/0 = 0
@@ -234,8 +234,8 @@ texture_region_size = Vector2i(64, 64)
 tile_size = Vector2i(64, 64)
 physics_layer_0/collision_layer = 1
 physics_layer_1/collision_layer = 1
-sources/0 = SubResource("TileSetAtlasSource_fec62")
-sources/1 = SubResource("TileSetAtlasSource_tva76")
+sources/0 = SubResource("TileSetAtlasSource_pga1i")
+sources/1 = SubResource("TileSetAtlasSource_pukdt")
 
 [node name="stars" type="Node2D" unique_id=340203654]
 
@@ -282,7 +282,7 @@ repeat_times = 6
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Parallax2D" unique_id=322301229]
 sprite_frames = SubResource("SpriteFrames_2o1mu")
 animation = &"stars"
-frame_progress = 0.6605102
+frame_progress = 0.681739
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1347630205]
 scale = Vector2(7.25, 7.25)
