@@ -1,0 +1,53 @@
+[gd_scene format=4 uid="uid://b6rcnxxtigyob"]
+
+[ext_resource type="Texture2D" uid="uid://d4m1k8sc2uh4j" path="res://assets/damage/barrel_down.png" id="1_toclq"]
+[ext_resource type="Texture2D" uid="uid://b5rs2eol6d7sf" path="res://assets/objects/stones/grass_stone.png" id="2_hdfmn"]
+[ext_resource type="Texture2D" uid="uid://df7k8clvhppqj" path="res://assets/objects/stones/grass_stone_below.png" id="3_p84v7"]
+[ext_resource type="PackedScene" uid="uid://cy8f4wn5lwrmp" path="res://main_character.tscn" id="4_hdfmn"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_7plk7"]
+bounce = 0.14
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_c4wnb"]
+radius = 41.0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cjlay"]
+texture = ExtResource("2_hdfmn")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -1.233738, 32, -0.9253006, 32, -32, 32, 32, -32, 32)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kkews"]
+texture = ExtResource("3_p84v7")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_qjudn"]
+tile_size = Vector2i(64, 64)
+physics_layer_0/collision_layer = 1
+physics_layer_1/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_cjlay")
+sources/1 = SubResource("TileSetAtlasSource_kkews")
+
+[node name="brallel" type="Node2D" unique_id=402041524]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=2668718]
+position = Vector2(856, 376)
+physics_material_override = SubResource("PhysicsMaterial_7plk7")
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D" unique_id=1753924632]
+scale = Vector2(2.85, 2.85)
+texture = ExtResource("1_toclq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=49744016]
+position = Vector2(-1, 1)
+shape = SubResource("CircleShape2D_c4wnb")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=451057855]
+position = Vector2(783, 498)
+scale = Vector2(0.475, 0.475)
+tile_map_data = PackedByteArray("AAD4/wQAAQAAAAAAAAD5/wQAAQAAAAAAAAD6/wQAAQAAAAAAAAD7/wQAAQAAAAAAAAD8/wQAAQAAAAAAAAD9/wQAAQAAAAAAAAD+/wQAAQAAAAAAAAD//wQAAQAAAAAAAAAAAAQAAQAAAAAAAAABAAQAAQAAAAAAAAACAAQAAQAAAAAAAAADAAQAAQAAAAAAAAAEAAQAAQAAAAAAAAAFAAQAAQAAAAAAAAAGAAQAAQAAAAAAAAAHAAQAAQAAAAAAAAAIAAQAAQAAAAAAAAD3/wIAAAAAAAAAAAD3/wMAAQAAAAAAAAD3/wQAAQAAAAAAAAD4/wIAAAAAAAAAAAD4/wMAAQAAAAAAAAD5/wIAAAAAAAAAAAD5/wMAAQAAAAAAAAD6/wIAAAAAAAAAAAD6/wMAAQAAAAAAAAD7/wIAAAAAAAAAAAD7/wMAAQAAAAAAAAD8/wIAAAAAAAAAAAD8/wMAAQAAAAAAAAD9/wIAAAAAAAAAAAD9/wMAAQAAAAAAAAD+/wIAAAAAAAAAAAD+/wMAAQAAAAAAAAD//wIAAAAAAAAAAAD//wMAAQAAAAAAAAAAAAIAAAAAAAAAAAAAAAMAAQAAAAAAAAABAAIAAAAAAAAAAAABAAMAAQAAAAAAAAACAAIAAAAAAAAAAAACAAMAAQAAAAAAAAADAAIAAAAAAAAAAAADAAMAAQAAAAAAAAAEAAIAAAAAAAAAAAAEAAMAAQAAAAAAAAAFAAIAAAAAAAAAAAAFAAMAAQAAAAAAAAAGAAIAAAAAAAAAAAAGAAMAAQAAAAAAAAAHAAIAAAAAAAAAAAAHAAMAAQAAAAAAAAAIAAIAAAAAAAAAAAAIAAMAAQAAAAAAAAAEAAAAAAAAAAAAAAA=")
+tile_set = SubResource("TileSet_qjudn")
+
+[node name="CharacterBody2D" parent="." unique_id=1547571219 instance=ExtResource("4_hdfmn")]
+position = Vector2(1189, 357)
