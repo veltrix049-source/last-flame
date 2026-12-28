@@ -5,8 +5,11 @@
 [ext_resource type="Texture2D" uid="uid://bf4jlavh4ufkq" path="res://assets/character/character-idle.png" id="3_pga1i"]
 [ext_resource type="Texture2D" uid="uid://1mbq533br46c" path="res://assets/character/character-walk.png" id="4_pukdt"]
 [ext_resource type="Texture2D" uid="uid://ctdfy1sgl2n0v" path="res://assets/bg/stars_bg.png" id="5_fec62"]
+[ext_resource type="Script" uid="uid://ogh0wmxtyywa" path="res://parallax_2d.gd" id="5_pukdt"]
 [ext_resource type="Texture2D" uid="uid://b5rs2eol6d7sf" path="res://assets/objects/stones/grass_stone.png" id="6_pga1i"]
 [ext_resource type="Texture2D" uid="uid://df7k8clvhppqj" path="res://assets/objects/stones/grass_stone_below.png" id="7_pukdt"]
+[ext_resource type="Script" uid="uid://dhg8grwxvt74b" path="res://npc_red_pink.gd" id="9_tva76"]
+[ext_resource type="Texture2D" uid="uid://mjbdvjmsweir" path="res://assets/last flame/NPC-red-Pink.png" id="10_carq4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tva76"]
 size = Vector2(64, 136)
@@ -237,6 +240,48 @@ physics_layer_1/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_pga1i")
 sources/1 = SubResource("TileSetAtlasSource_pukdt")
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ip5v"]
+atlas = ExtResource("10_carq4")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q5dlx"]
+atlas = ExtResource("10_carq4")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c4wnb"]
+atlas = ExtResource("10_carq4")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7plk7"]
+atlas = ExtResource("10_carq4")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_iwoj7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6ip5v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q5dlx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c4wnb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7plk7")
+}],
+"loop": 1,
+"name": &"NPC-red-pink",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ywb47"]
+radius = 105.11898
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rcdje"]
+bg_color = Color(0.017560704, 0.08110655, 0.16586775, 1)
+
 [node name="stars" type="Node2D" unique_id=340203654]
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1248220384 groups=["player"]]
@@ -278,13 +323,56 @@ zoom = Vector2(0.23, 0.23)
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=1317275305]
 repeat_size = Vector2(1920, 1080)
 repeat_times = 6
+script = ExtResource("5_pukdt")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Parallax2D" unique_id=322301229]
 sprite_frames = SubResource("SpriteFrames_2o1mu")
 animation = &"stars"
-frame_progress = 0.681739
+frame_progress = 0.64439327
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1347630205]
 scale = Vector2(7.25, 7.25)
 tile_map_data = PackedByteArray("AAD4/wQAAQAAAAAAAAD5/wQAAQAAAAAAAAD6/wQAAQAAAAAAAAD7/wQAAQAAAAAAAAD8/wQAAQAAAAAAAAD9/wQAAQAAAAAAAAD+/wQAAQAAAAAAAAD//wQAAQAAAAAAAAAAAAQAAQAAAAAAAAABAAQAAQAAAAAAAAACAAQAAQAAAAAAAAADAAQAAQAAAAAAAAAEAAQAAQAAAAAAAAAFAAQAAQAAAAAAAAAGAAQAAQAAAAAAAAAHAAQAAQAAAAAAAAAIAAQAAQAAAAAAAAD3/wIAAAAAAAAAAAD3/wMAAQAAAAAAAAD3/wQAAQAAAAAAAAD4/wIAAAAAAAAAAAD4/wMAAQAAAAAAAAD5/wIAAAAAAAAAAAD5/wMAAQAAAAAAAAD6/wIAAAAAAAAAAAD6/wMAAQAAAAAAAAD7/wIAAAAAAAAAAAD7/wMAAQAAAAAAAAD8/wIAAAAAAAAAAAD8/wMAAQAAAAAAAAD9/wIAAAAAAAAAAAD9/wMAAQAAAAAAAAD+/wIAAAAAAAAAAAD+/wMAAQAAAAAAAAD//wIAAAAAAAAAAAD//wMAAQAAAAAAAAAAAAIAAAAAAAAAAAAAAAMAAQAAAAAAAAABAAIAAAAAAAAAAAABAAMAAQAAAAAAAAACAAIAAAAAAAAAAAACAAMAAQAAAAAAAAADAAIAAAAAAAAAAAADAAMAAQAAAAAAAAAEAAIAAAAAAAAAAAAEAAMAAQAAAAAAAAAFAAIAAAAAAAAAAAAFAAMAAQAAAAAAAAAGAAIAAAAAAAAAAAAGAAMAAQAAAAAAAAAHAAIAAAAAAAAAAAAHAAMAAQAAAAAAAAAIAAIAAAAAAAAAAAAIAAMAAQAAAAAAAAA=")
 tile_set = SubResource("TileSet_carq4")
+
+[node name="NPC-red-Pink" type="Area2D" parent="." unique_id=1978206315]
+position = Vector2(1545, 740)
+script = ExtResource("9_tva76")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="NPC-red-Pink" unique_id=170179300]
+position = Vector2(25, 260)
+scale = Vector2(10.025, 10.025)
+sprite_frames = SubResource("SpriteFrames_iwoj7")
+animation = &"NPC-red-pink"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NPC-red-Pink" unique_id=116354164]
+position = Vector2(5, 180)
+scale = Vector2(2.82, 2.82)
+shape = SubResource("CircleShape2D_ywb47")
+
+[node name="prompt" type="Label" parent="NPC-red-Pink" unique_id=2066109329]
+offset_left = -164.0
+offset_top = 134.0
+offset_right = -115.0
+offset_bottom = 157.0
+text = " E"
+
+[node name="DialogueLayer" type="CanvasLayer" parent="NPC-red-Pink" unique_id=950731685]
+layer = 3
+
+[node name="Panel" type="Panel" parent="NPC-red-Pink/DialogueLayer" unique_id=1441537132]
+offset_left = -1957.0
+offset_top = -1659.0
+offset_right = -753.0
+offset_bottom = -1455.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_rcdje")
+
+[node name="Label" type="Label" parent="NPC-red-Pink/DialogueLayer/Panel" unique_id=1244334232]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 118.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
