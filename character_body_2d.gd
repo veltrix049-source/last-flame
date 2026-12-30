@@ -5,7 +5,7 @@ const JUMP_VELOCITY = -450.0
 const GRAVITY = 1000.0
 const BURN_DRAIN = 8.0
 const PUSH_FORCE = 40.0
-const ACCEL =3000.0
+const ACCEL =1.0
 var coyote=0.0
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var burn_zone = $burnzone
@@ -13,7 +13,24 @@ var coyote=0.0
 
 
 func _physics_process(delta):
+	
+	
 	#intia and movementum
+	var dir=Input.get_axis("ui_left","ui_right")
+	#velocity.x=move_toward(velocity.x,dir*SPEED,ACCEL*delta)
+	#velocity.y+=GRAVITY*delta
+	
+	coyote=0.1 if is_on_floor() else coyote-delta
+	if Input.is_action_just_pressed("ui_accept") and coyote>0:
+		velocity.y=JUMP_VELOCITY
+		coyote=0.0
+		
+	#if Input.is_action_just_released("ui_accept") and velocity.y<0:
+		#velocity.y*=0.5
+	#move_and_slide()
+
+	#done with the movementum code!
+	
 	
 	if Input.is_action_pressed("burn") and flame> 0.0:
 		set_flame(flame - BURN_DRAIN*delta)
@@ -28,7 +45,6 @@ func _physics_process(delta):
 	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
 		velocity.y = JUMP_VELOCITY
 
-	var dir = Input.get_axis("ui_left","ui_right")
 	velocity.x = dir * SPEED
 	#box oushing code
 	for i in get_slide_collision_count():

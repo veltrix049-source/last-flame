@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://b0aj6illqowt3"]
 
 [ext_resource type="Texture2D" uid="uid://cgc267iej3lk8" path="res://assets/bg/bg-1-lastflame.png" id="1_epypp"]
+[ext_resource type="PackedScene" uid="uid://dob5ifbiqr4uv" path="res://main_dark_lighting.tscn" id="2_q5dlx"]
 [ext_resource type="Texture2D" uid="uid://cyq0iti52kbim" path="res://assets/objects/stones/stone-tiles-0.png" id="6_hqns4"]
 [ext_resource type="Texture2D" uid="uid://b7t2ny8l2ixa6" path="res://assets/objects/stones/stone-tiles-1.png" id="7_x0ka3"]
 [ext_resource type="Texture2D" uid="uid://304kkpi63ngb" path="res://assets/objects/stones/stone-tiles-2.png" id="8_0h7mo"]
@@ -348,7 +349,7 @@ offset_right = 6516.0
 offset_bottom = 1859.0
 color = Color(0.050980393, 0.08235294, 0.1254902, 1)
 
-[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1662458443]
+[node name="CanvasModulate" parent="." unique_id=1079770161 instance=ExtResource("2_q5dlx")]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1730550623]
 environment = SubResource("Environment_wsohs")

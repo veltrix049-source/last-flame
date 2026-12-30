@@ -174,7 +174,7 @@ width = 256
 height = 256
 fill = 1
 fill_from = Vector2(0.5, 0.5)
-fill_to = Vector2(1, 0.5)
+fill_to = Vector2(0.76363635, 0.70181817)
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fs4d3"]
 radius = 6.2350082
@@ -199,9 +199,9 @@ sprite_frames = SubResource("SpriteFrames_vq2u3")
 animation = &"fall"
 
 [node name="PointLight2D" type="PointLight2D" parent="." unique_id=94138090]
-position = Vector2(-453.00003, 73)
-scale = Vector2(0.657, 0.657)
-color = Color(0.9836007, 0.56842583, 0.23408288, 1)
+position = Vector2(-452.9915, 73.50428)
+scale = Vector2(1.3301247, 1.3301247)
+color = Color(0.8117647, 0.6117647, 0.3882353, 1)
 energy = 1.3
 shadow_enabled = true
 shadow_filter = 1
