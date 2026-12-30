@@ -1,7 +1,7 @@
 extends Area2D
 
 @export var zoom_lever=1.005
-@export var normal_zoom=1.395
+@export var normal_zoom=2.64
 @export var duration=1.0
 
 func _ready():

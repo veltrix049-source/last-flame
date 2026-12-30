@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c0ak5pd6egpoo"]
+
+[ext_resource type="Script" uid="uid://donclxt8wlaec" path="res://blackFade_change_scenes.gd" id="1_r5s6f"]
+
+[node name="fade_Change_scene" type="Node2D" unique_id=1434018968]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=378711156]
+script = ExtResource("1_r5s6f")
