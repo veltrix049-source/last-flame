@@ -5,12 +5,15 @@ const JUMP_VELOCITY = -450.0
 const GRAVITY = 1000.0
 const BURN_DRAIN = 8.0
 const PUSH_FORCE = 40.0
+const ACCEL =3000.0
+var coyote=0.0
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var burn_zone = $burnzone
 
 
 
 func _physics_process(delta):
+	#intia and movementum
 	
 	if Input.is_action_pressed("burn") and flame> 0.0:
 		set_flame(flame - BURN_DRAIN*delta)

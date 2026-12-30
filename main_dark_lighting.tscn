@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://dob5ifbiqr4uv"]
+
+[node name="CanvasModulate" type="CanvasModulate" unique_id=1079770161]
+color = Color(0.118792705, 0.23107609, 0.30953425, 1)

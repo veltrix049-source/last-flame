@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://b6rcnxxtigyob"]
 
+[ext_resource type="PackedScene" uid="uid://dob5ifbiqr4uv" path="res://main_dark_lighting.tscn" id="1_p84v7"]
 [ext_resource type="Texture2D" uid="uid://d4m1k8sc2uh4j" path="res://assets/damage/barrel_down.png" id="1_toclq"]
 [ext_resource type="Texture2D" uid="uid://b5rs2eol6d7sf" path="res://assets/objects/stones/grass_stone.png" id="2_hdfmn"]
 [ext_resource type="Texture2D" uid="uid://df7k8clvhppqj" path="res://assets/objects/stones/grass_stone_below.png" id="3_p84v7"]
@@ -31,6 +32,8 @@ sources/1 = SubResource("TileSetAtlasSource_kkews")
 
 [node name="brallel" type="Node2D" unique_id=402041524]
 
+[node name="CanvasModulate" parent="." unique_id=1079770161 instance=ExtResource("1_p84v7")]
+
 [node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=2668718]
 position = Vector2(856, 376)
 physics_material_override = SubResource("PhysicsMaterial_7plk7")
@@ -45,7 +48,6 @@ shape = SubResource("CircleShape2D_c4wnb")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=451057855]
 position = Vector2(783, 498)
-scale = Vector2(0.475, 0.475)
 tile_map_data = PackedByteArray("AAD4/wQAAQAAAAAAAAD5/wQAAQAAAAAAAAD6/wQAAQAAAAAAAAD7/wQAAQAAAAAAAAD8/wQAAQAAAAAAAAD9/wQAAQAAAAAAAAD+/wQAAQAAAAAAAAD//wQAAQAAAAAAAAAAAAQAAQAAAAAAAAABAAQAAQAAAAAAAAACAAQAAQAAAAAAAAADAAQAAQAAAAAAAAAEAAQAAQAAAAAAAAAFAAQAAQAAAAAAAAAGAAQAAQAAAAAAAAAHAAQAAQAAAAAAAAAIAAQAAQAAAAAAAAD3/wIAAAAAAAAAAAD3/wMAAQAAAAAAAAD3/wQAAQAAAAAAAAD4/wIAAAAAAAAAAAD4/wMAAQAAAAAAAAD5/wIAAAAAAAAAAAD5/wMAAQAAAAAAAAD6/wIAAAAAAAAAAAD6/wMAAQAAAAAAAAD7/wIAAAAAAAAAAAD7/wMAAQAAAAAAAAD8/wIAAAAAAAAAAAD8/wMAAQAAAAAAAAD9/wIAAAAAAAAAAAD9/wMAAQAAAAAAAAD+/wIAAAAAAAAAAAD+/wMAAQAAAAAAAAD//wIAAAAAAAAAAAD//wMAAQAAAAAAAAAAAAIAAAAAAAAAAAAAAAMAAQAAAAAAAAABAAIAAAAAAAAAAAABAAMAAQAAAAAAAAACAAIAAAAAAAAAAAACAAMAAQAAAAAAAAADAAIAAAAAAAAAAAADAAMAAQAAAAAAAAAEAAIAAAAAAAAAAAAEAAMAAQAAAAAAAAAFAAIAAAAAAAAAAAAFAAMAAQAAAAAAAAAGAAIAAAAAAAAAAAAGAAMAAQAAAAAAAAAHAAIAAAAAAAAAAAAHAAMAAQAAAAAAAAAIAAIAAAAAAAAAAAAIAAMAAQAAAAAAAAAEAAAAAAAAAAAAAAA=")
 tile_set = SubResource("TileSet_qjudn")
 
