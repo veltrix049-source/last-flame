@@ -181,6 +181,25 @@ fill_to = Vector2(0.76363635, 0.70181817)
 radius = 6.2350082
 height = 41.247
 
+[sub_resource type="Curve" id="Curve_8yqgs"]
+_limits = [0.0, 1.0, 0.9377878, 1.0]
+_data = [Vector2(0.9755893, 0.58482146), 0.0, 0.0, 0, 0, Vector2(0.9979076, 0.91517854), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_jw0ju"]
+colors = PackedColorArray(0.611027, 0.85011137, 0.9542852, 1, 0.9799282, 0.43189368, 0.22528347, 1)
+
+[sub_resource type="Gradient" id="Gradient_u3evn"]
+colors = PackedColorArray(0.25406167, 0.36376622, 0.8677445, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_2v62t"]
+gradient = SubResource("Gradient_u3evn")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5345455, 0.5418182)
+fill_to = Vector2(0.15636364, 0.5163636)
+
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1547571219 groups=["player"]]
 z_index = 12
 scale = Vector2(0.615, 0.615)
@@ -218,6 +237,28 @@ shape = SubResource("CapsuleShape2D_fs4d3")
 position = Vector2(-453, 81)
 zoom = Vector2(1.675, 1.675)
 limit_left = -570
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="Camera2D" unique_id=720676337]
+position = Vector2(85.52033, 0.30080986)
+amount = 40
+lifetime = 8.77
+preprocess = 8.05
+speed_scale = 0.32
+randomness = 0.19
+emission_shape = 3
+emission_rect_extents = Vector2(560, 315)
+direction = Vector2(0, 0)
+gravity = Vector2(30, 0)
+scale_amount_min = 2.0
+scale_amount_max = 2.0
+scale_amount_curve = SubResource("Curve_8yqgs")
+color = Color(0.4463223, 1.026459, 1.0334309, 1)
+color_ramp = SubResource("Gradient_jw0ju")
+
+[node name="PointLight2D" type="PointLight2D" parent="Camera2D/CPUParticles2D" unique_id=2023965947]
+visible = false
+position = Vector2(0, 1.6260164)
+texture = SubResource("GradientTexture2D_2v62t")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2000542134]
 stream = ExtResource("5_8yqgs")

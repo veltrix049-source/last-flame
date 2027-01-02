@@ -308,16 +308,14 @@ size = Vector2(131, 372)
 [sub_resource type="CircleShape2D" id="CircleShape2D_q5dlx"]
 radius = 346.11703
 
-[sub_resource type="Gradient" id="Gradient_24dk6"]
-colors = PackedColorArray(0.78891283, 2.9600412e-06, 7.70092e-07, 1, 1, 1, 1, 0)
-metadata/_snap_enabled = true
-metadata/_snap_count = 2
+[sub_resource type="Gradient" id="Gradient_7mj2a"]
+colors = PackedColorArray(0, 0, 0, 1, 1, 1, 1, 0)
 
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_mryly"]
-gradient = SubResource("Gradient_24dk6")
-use_hdr = true
-fill_from = Vector2(0.37883958, 0.54948807)
-fill_to = Vector2(1, 0.59385663)
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_gbyh4"]
+gradient = SubResource("Gradient_7mj2a")
+width = 250
+fill_from = Vector2(0.29090908, 0.66545457)
+fill_to = Vector2(0.7381818, 0.6109091)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7plk7"]
 size = Vector2(20, 276.5)
@@ -379,7 +377,7 @@ tile_map_data = PackedByteArray("AADu/wIAAAAAAAAAAADv/wIAAAAAAAAAAADw/wIAAAAAAAA
 tile_set = SubResource("TileSet_kt675")
 
 [node name="CharacterBody2D" parent="." unique_id=1547571219 instance=ExtResource("9_540hr")]
-position = Vector2(106.99997, -114.999985)
+position = Vector2(96.99951, -113.00009)
 
 [node name="fadelayer" type="CanvasLayer" parent="." unique_id=1370918659]
 layer = 10
@@ -1004,14 +1002,10 @@ shape = SubResource("CircleShape2D_q5dlx")
 
 [node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=126411364]
 
-[node name="TextureRect" type="TextureRect" parent="CanvasLayer2" unique_id=696402579]
-z_index = 1
-offset_left = 3898.0
-offset_top = 669.0
-offset_right = 4875.0
-offset_bottom = 1043.0
-mouse_filter = 2
-texture = SubResource("GradientTexture2D_mryly")
+[node name="PointLight2D" type="PointLight2D" parent="CanvasLayer2" unique_id=474026680]
+position = Vector2(4206.5, 855)
+scale = Vector2(9.109372, 4.5625)
+texture = SubResource("GradientTexture2D_gbyh4")
 
 [node name="forest" type="Area2D" parent="." unique_id=2096131825]
 script = ExtResource("39_c4wnb")
@@ -1052,9 +1046,7 @@ texture = SubResource("GradientTexture2D_540hr")
 
 [node name="main_audio" type="AudioStreamPlayer" parent="." unique_id=1524671863]
 stream = ExtResource("39_fbwgr")
-volume_db = -8.667
 autoplay = true
 
 [node name="cave" type="AudioStreamPlayer" parent="." unique_id=657739804]
 stream = ExtResource("42_7mj2a")
-volume_db = -18.909
