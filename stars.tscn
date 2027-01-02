@@ -111,7 +111,6 @@ bg_color = Color(0.017560704, 0.08110655, 0.16586775, 1)
 scale = Vector2(0.174, 0.212)
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=1317275305]
-visible = false
 repeat_size = Vector2(334, 227)
 repeat_times = 6
 script = ExtResource("5_pukdt")

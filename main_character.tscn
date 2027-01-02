@@ -215,5 +215,5 @@ shape = SubResource("CapsuleShape2D_fs4d3")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=27854871]
 position = Vector2(-453, 81)
-zoom = Vector2(2.64, 2.64)
+zoom = Vector2(1.675, 1.675)
 limit_left = -570
