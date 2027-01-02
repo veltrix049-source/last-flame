@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://b0aj6illqowt3"]
 
+[ext_resource type="Script" uid="uid://b3n75k4bkwhee" path="res://main_scene_music.gd" id="1_7plk7"]
 [ext_resource type="Texture2D" uid="uid://cgc267iej3lk8" path="res://assets/bg/bg-1-lastflame.png" id="1_epypp"]
 [ext_resource type="PackedScene" uid="uid://dob5ifbiqr4uv" path="res://main_dark_lighting.tscn" id="2_q5dlx"]
 [ext_resource type="Texture2D" uid="uid://cyq0iti52kbim" path="res://assets/objects/stones/stone-tiles-0.png" id="6_hqns4"]
@@ -40,6 +41,7 @@
 [ext_resource type="Script" uid="uid://b34l7mtt3heho" path="res://brallel.gd" id="39_7plk7"]
 [ext_resource type="Script" uid="uid://du6cl1g2wojkx" path="res://forest.gd" id="39_c4wnb"]
 [ext_resource type="AudioStream" uid="uid://c6nobgp44daef" path="res://assets/music/BeepBox-Song.wav" id="39_fbwgr"]
+[ext_resource type="AudioStream" uid="uid://bemys0gc2vpe" path="res://assets/music/cave.mp3" id="42_7mj2a"]
 
 [sub_resource type="Environment" id="Environment_wsohs"]
 glow_enabled = true
@@ -340,6 +342,7 @@ fill_from = Vector2(0.5, 0.5)
 fill_to = Vector2(0.115523465, 0.0866426)
 
 [node name="Node2D" type="Node2D" unique_id=1911158679 groups=["ice"]]
+script = ExtResource("1_7plk7")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1803429265]
 z_index = -3
@@ -1051,3 +1054,7 @@ texture = SubResource("GradientTexture2D_540hr")
 stream = ExtResource("39_fbwgr")
 volume_db = -8.667
 autoplay = true
+
+[node name="cave" type="AudioStreamPlayer" parent="." unique_id=657739804]
+stream = ExtResource("42_7mj2a")
+volume_db = -18.909
