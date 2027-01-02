@@ -22,6 +22,7 @@
 [ext_resource type="Texture2D" uid="uid://bmlck47gppgpu" path="res://assets/objects/lantern.png" id="16_ta5nu"]
 [ext_resource type="Texture2D" uid="uid://dtygncj6j1oto" path="res://assets/objects/wood-walls-tiles.png" id="17_flf07"]
 [ext_resource type="Texture2D" uid="uid://c0ena7n0l0jfn" path="res://assets/objects/box-0.png" id="18_k73cj"]
+[ext_resource type="AudioStream" uid="uid://bqtcyjqxuiiij" path="res://assets/music/splash.mp3" id="19_7plk7"]
 [ext_resource type="Texture2D" uid="uid://bcb8wdvfyqtj5" path="res://assets/objects/box-2.png" id="19_fs4d3"]
 [ext_resource type="Script" uid="uid://coc0xevph5sw8" path="res://button.gd" id="19_rjqkl"]
 [ext_resource type="Script" uid="uid://bktlqpxobxfcw" path="res://movingPlatform.gd" id="25_bjha6"]
@@ -543,6 +544,9 @@ offset_right = 283.0
 offset_bottom = 554.0
 color = Color(0.1500825, 0.7417934, 0.8056512, 1)
 
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="water" unique_id=1277147828]
+stream = ExtResource("19_7plk7")
+
 [node name="water2" type="Area2D" parent="." unique_id=532000446]
 z_index = -3
 script = ExtResource("14_nr8wp")
@@ -559,6 +563,9 @@ offset_top = 7.0
 offset_right = 1093.0
 offset_bottom = 147.0
 color = Color(0.1500825, 0.7417934, 0.8056512, 1)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="water2" unique_id=749942575]
+stream = ExtResource("19_7plk7")
 
 [node name="water3" type="Area2D" parent="." unique_id=167433858]
 z_index = -3
@@ -577,6 +584,9 @@ offset_right = 2753.0
 offset_bottom = 734.0
 color = Color(0.1500825, 0.7417934, 0.8056512, 1)
 
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="water3" unique_id=1008798496]
+stream = ExtResource("19_7plk7")
+
 [node name="water4" type="Area2D" parent="." unique_id=1515184211]
 z_index = -3
 script = ExtResource("14_nr8wp")
@@ -594,6 +604,9 @@ offset_right = 3269.0
 offset_bottom = 796.0
 color = Color(0.1500825, 0.7417934, 0.8056512, 1)
 
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="water4" unique_id=2047679171]
+stream = ExtResource("19_7plk7")
+
 [node name="water5" type="Area2D" parent="." unique_id=1242521223]
 z_index = -3
 script = ExtResource("14_nr8wp")
@@ -610,6 +623,9 @@ offset_top = 819.0
 offset_right = 3905.0
 offset_bottom = 1036.0
 color = Color(0.1500825, 0.7417934, 0.8056512, 1)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="water5" unique_id=299488206]
+stream = ExtResource("19_7plk7")
 
 [node name="ice" type="StaticBody2D" parent="." unique_id=360874391]
 visible = false
@@ -1031,6 +1047,7 @@ texture = ExtResource("37_6ip5v")
 [node name="PointLight2D" type="PointLight2D" parent="torch" unique_id=701099545]
 texture = SubResource("GradientTexture2D_540hr")
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1524671863]
+[node name="main_audio" type="AudioStreamPlayer" parent="." unique_id=1524671863]
 stream = ExtResource("39_fbwgr")
+volume_db = -8.667
 autoplay = true
